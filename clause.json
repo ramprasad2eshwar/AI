@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "clauses": [
+    {
+      "contract_type": "NDA",
+      "industry": "General",
+      "clause_name": "Confidential Information",
+      "description": "Defines what constitutes confidential information.",
+      "sample_text": "Confidential Information means any non-public business, technical, or financial information disclosed by either party, whether orally, in writing, or by inspection."
+    },
+    {
+      "contract_type": "NDA",
+      "industry": "General",
+      "clause_name": "Exclusions",
+      "description": "Lists information that is not confidential.",
+      "sample_text": "Confidential Information does not include information that is publicly available, independently developed without reference to the other party's information, or rightfully received from a third party."
+    },
+    {
+      "contract_type": "MSA",
+      "industry": "Technology",
+      "clause_name": "Services",
+      "description": "Describes the services to be provided under the agreement.",
+      "sample_text": "Provider shall perform the services described in each Statement of Work executed by the parties, subject to the terms of this Agreement."
+    },
+    {
+      "contract_type": "MSA",
+      "industry": "Technology",
+      "clause_name": "Fees and Payment",
+      "description": "Defines pricing, invoicing, and payment terms.",
+      "sample_text": "Customer shall pay all fees within thirty (30) days of the invoice date. Overdue amounts may accrue interest at 1.5% per month."
+    },
+    {
+      "contract_type": "SaaS Agreement",
+      "industry": "Technology",
+      "clause_name": "Service Levels",
+      "description": "Defines uptime commitments and remedies.",
+      "sample_text": "Provider will make the Service available 99.5% of the time, excluding scheduled maintenance, as measured monthly."
+    },
+    {
+      "contract_type": "Employment Agreement",
+      "industry": "General",
+      "clause_name": "Non-Compete",
+      "description": "Restricts competition for a defined period and scope.",
+      "sample_text": "During employment and for twelve (12) months thereafter, Employee shall not engage in a business that competes with the Company within the Territory."
+    },
+    {
+      "contract_type": "License Agreement",
+      "industry": "Software",
+      "clause_name": "Grant of License",
+      "description": "Specifies the rights granted to the licensee.",
+      "sample_text": "Licensor grants Licensee a non-exclusive, non-transferable, revocable license to use the Software for internal business purposes."
+    },
+    {
+      "contract_type": "Lease Agreement",
+      "industry": "Real Estate",
+      "clause_name": "Term and Renewal",
+      "description": "Defines the lease period and renewal options.",
+      "sample_text": "The lease term shall begin on the Effective Date and continue for twelve (12) months, with one (1) optional renewal term upon mutual written agreement."
+    },
+    {
+      "contract_type": "Supply Agreement",
+      "industry": "Manufacturing",
+      "clause_name": "Delivery and Risk of Loss",
+      "description": "Specifies delivery obligations and risk transfer.",
+      "sample_text": "Supplier shall deliver products FOB Origin. Risk of loss transfers to Buyer upon delivery to the carrier."
+    },
+    {
+      "contract_type": "Professional Services Agreement",
+      "industry": "Consulting",
+      "clause_name": "Independent Contractor",
+      "description": "Clarifies contractor status and responsibilities.",
+      "sample_text": "Consultant is an independent contractor and not an employee, partner, or joint venturer of Company."
+    }
+  ]
+}
